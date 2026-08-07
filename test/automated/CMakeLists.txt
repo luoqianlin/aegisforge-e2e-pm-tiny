@@ -1,0 +1,2 @@
+add_executable(aegisforge_pm_tiny_smoke smoke.cpp)
+add_test(NAME aegisforge_pm_tiny_smoke COMMAND aegisforge_pm_tiny_smoke)
