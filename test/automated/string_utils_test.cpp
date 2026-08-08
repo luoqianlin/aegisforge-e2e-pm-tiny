@@ -30,6 +30,7 @@ void test_splitext(const std::string &input,
 
 int main() {
     test_splitext("archive.tar.gz", "archive.tar", ".gz");
+    test_splitext("path/to/archive.tar.gz", "path/to/archive.tar", ".gz");
     test_splitext(".profile", ".profile", "");
     test_splitext("noextension", "noextension", "");
     test_splitext("trailing.", "trailing", ".");
