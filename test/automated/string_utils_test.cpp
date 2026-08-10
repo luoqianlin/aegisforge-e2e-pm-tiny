@@ -32,6 +32,9 @@ int main() {
     test_splitext("archive.tar.gz", "archive.tar", ".gz");
     test_splitext("path/to/archive.tar.gz", "path/to/archive.tar", ".gz");
     test_splitext(".profile", ".profile", "");
+    test_splitext("file.name.txt", "file.name", ".txt");
+    test_splitext("a.b.c.d", "a.b.c", ".d");
+    test_splitext("..hidden", "..hidden", "");
     test_splitext("noextension", "noextension", "");
     test_splitext("trailing.", "trailing", ".");
     test_splitext("...", "...", "");
